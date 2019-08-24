@@ -7,9 +7,9 @@
 
 > Insert quotes
 
-<html>
+`<html>
 
 <style>
 body {
 background-color: #d24dff
-}
+}`
