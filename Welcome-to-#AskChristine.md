@@ -7,9 +7,5 @@
 
 > Insert quotes
 
-`<html>
 
-<style>
-body {
-background-color: #d24dff
-}`
+***
